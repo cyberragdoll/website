@@ -321,7 +321,9 @@ export const TALKS: Talk[] = [
     date: "2026-12-04",
     location: "Heverlee, Belgium",
     type: 'Hosting',
-    description: "Panel moderator for the 10-year anniversary event of the Techniek- en Wetenschapsacademie at UCLL, facilitating the discussion and bringing together key insights and recurring themes."
+    description: "Panel moderator for the 10-year anniversary event of the Techniek- en Wetenschapsacademie at UCLL, facilitating the discussion and bringing together key insights and recurring themes.",
+    imageUrl: "/TWA1.png",
+    gallery: ["/TWA2.png"]
   },
   {
     id: 'academictalk70',
